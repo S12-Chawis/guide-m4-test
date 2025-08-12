@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>csv practice</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h2>Import your CSV files</h2>
+    <form action="/import-users" method="post" enctype="multipart/form-data">
+        <div id="csv-file-users">
+            <label for="users">Users form</label>
+            <input 
+                type="file"
+                name="users"
+                accept=".csv"
+            >
+        </div>
+
+        <div>
+            <input type="submit" value="store file">
+        </div>
+    </form>
+
+    <form action="/import-pets" method="post" enctype="multipart/form-data">
+        <div id="csv-file-pets">
+            <label for="pets">Pets form</label>
+            <input 
+                type="file"
+                name="pets"
+                accept=".csv"
+            >
+        </div>
+
+        <div>
+            <input type="submit" value="store file">
+        </div>
+    </form>
+
+    <button id="show-users-button">Show users</button>
+    <div id="users-table"></div>
+
+    <button id="show-pets-button">Show pets</button>
+    <div id="pets-table"></div>
+
+    <script src="./assets/client.js"></script>
+</body>
+</html>
